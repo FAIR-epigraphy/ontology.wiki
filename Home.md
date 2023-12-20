@@ -19,5 +19,7 @@ This draft ontology has the following namespace: [https://w3id.org/epont/ontolog
 
 These two OWL files are stored in Zenodo at: [https://zenodo.org/record/4444132#.YAISa8VKjRY](https://www.google.com/url?q=https://zenodo.org/record/4444132%23.YAISa8VKjRY&sa=D&source=editors&ust=1616770310017000&usg=AOvVaw0-1utOWJRA9sMDGy25C706).
 
+The pilot epigraphic browser developed by FAIR Epigraphy at [browser.inscriptiones.org](https://browser.inscriptiones.org/) demonstrates the viability both of the approach and this draft ontology.
+
 ## Looking ahead
 It is the aim of FAIR Epigraphy to build on this existing work, hosting, revising and further developing the draft ontology in collaboration with interested parties.
